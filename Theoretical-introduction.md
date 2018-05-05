@@ -17,25 +17,13 @@ Colons can be used to align columns.
 | 0             | Write 1       | Move type to the right |
 | 1             | Write 0       | Move type to the left  |
 
-There must be at least 3 dashes separating each header cell.
-The outer pipes (|) are optional, and you don't need to make the 
-raw Markdown line up prettily. You can also use inline Markdown.
-
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
-
-*  : ; ; 
-* **Write instruction** : None; Write 1; Write 0
-* **Move instruction** : None; Move tape to the right; Move tape to the right
-
 To complete the program, the state changes during the execution of the program on the machine must be considered. The following changes must be aded to table which can now be called a state table:
 
-* **Symbol read** : Blank; 0; 1
-* **Write instruction** : None; Write 1; Write 0
-* **Move instruction** : None; Move tape to the right; Move tape to the right
-* **Next state** : Stop state; State 0; State 1
+| State   | Symbol read   | Write instruction | Move instruction | Next state |
+| ------------- | ------------- |:-------------:| ----------------------:| ------------- |
+| `State 0`     | Blank         | None          | None                   | `Stop state`  |
+|               | 0             | Write 1       | Move type to the right | `State 0`     |
+|               | 1             | Write 0       | Move type to the left  | `State 1`     |
 
 # Mathematical model
 

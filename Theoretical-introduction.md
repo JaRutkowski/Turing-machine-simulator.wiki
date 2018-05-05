@@ -32,6 +32,7 @@ In mathematical model Turing Machine is described by the equation:
 **M = <Q, Σ, Γ, δ, q0, B, F>**
 
 The elements means:
+
 _Q_ - is a finite, non - empty set of states,
 
 _Σ_ - is the set of input symbols, that is, the set of symbols allowed to appear in the initial tape contents,

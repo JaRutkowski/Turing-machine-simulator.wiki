@@ -29,16 +29,52 @@ To complete the program, the state changes during the execution of the program o
 
 In mathematical model Turing Machine is described by the equation:
 
-M = <Q, Σ, Γ, δ, q0, B, F>
+**M = <Q, Σ, Γ, δ, q0, B, F>**
 
 The elements means:
-Q - is a finite, non - empty set of states,
+_Q_ - is a finite, non - empty set of states,
 
-Σ - is the set of input symbols, that is, the set of symbols allowed to appear in the initial tape contents,
+_Σ_ - is the set of input symbols, that is, the set of symbols allowed to appear in the initial tape contents,
 
-Γ - is a finite, non - empty set  of tape alphabet symbols;
+_Γ_ - is a finite, non - empty set  of tape alphabet symbols;
 
-δ - (Q \ F) x Γ → Q x Γ x {L,R} is a partial function called the transition function, where L is left shift, R is right shift. If δ  is not defined on the current state and the current tape symbol, then the machine halts
+_δ_ - (Q \ F) x Γ → Q x Γ x {L,R} is a partial function called the transition function, where L is left shift, R is right shift. If δ  is not defined on the current state and the current tape symbol, then the machine halts.
+
+Below is the simply example of mathematical model of the exemplary Turing Machine:
+
+_Q_ - {A, B, C, ∅} (states),
+
+_b_ - ∅ (blank symbol),
+
+_Σ_ - {1} (input symbol),
+
+_Γ_ - {0, 1} (tape alphabet symbols);
+
+_q0_ - A (initail state),
+
+_F_ - ∅ (final state),
+
+_δ_ - state table ilustrated below (transition function).
+
+Initailly all cells in the tape are marked with blank symbol.
+
+| State   | Symbol read   | Write instruction | Move instruction | Next state |
+| ------------- | ------------- |:-------------:| ----------------------:| ------------- |
+| `State A`     | 0             | Write 1       | Move type to the right | `State B`     |
+|               | 1             | Write 1       | Move type to the left  | `State C`     |
+| `State B`     | 0             | Write 1       | Move type to the left  | `State A`     |
+|               | 1             | Write 1       | Move type to the right | `State B`     |
+| `State C`     | 0             | Write 1       | Move type to the left  | `State B`     |
+|               | 1             | Write 1       | Move type to the right | `Stop state`  |
+
+In another representation the table can be as follow:
+
+| Type symbol   | Current state A | Current state B | Current state C |
+|               | W M NS          | W M NS          | W M NS          |
+| ------------- | ------------- |:-------------:| ----------------------:|
+| 0             | 1 R B         | 1 L A         | 1 L B                  |
+| 1             | 1 L C         | 1 R B         | 1 R 'Stop state'       |
+
 
   	                
 

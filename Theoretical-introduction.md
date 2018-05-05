@@ -24,12 +24,12 @@ To complete the program, the state changes during the execution of the program o
 # Mathematical model
 
 In mathematical model Turing Machine is described by the equation:
-M = <Q, Σ, Γ, δ, q0, B, F>
+M = <Q, Σ, Γ, {\displaystyle \delta } \delta, q0, B, F>
 
 The elements means:
 Q - is a finite, non - empty set of states,
 Σ - is the set of input symbols, that is, the set of symbols allowed to appear in the initial tape contents,
 Γ - is a finite, non - empty set  of tape alphabet symbols;
-δ - (Q \ F) x Γ → Q x Γ x {L,R} is a partial function called the transition function, where 
+{\displaystyle \delta } \delta - (Q \ F) x Γ → Q x Γ x {L,R} is a partial function called the transition function, where L is left shift, R is right shift. If {\displaystyle \delta } \delta  is not defined on the current state and the current tape symbol, then the machine halts
   	                
 

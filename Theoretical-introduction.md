@@ -70,7 +70,6 @@ Initailly all cells in the tape are marked with blank symbol.
 In another representation the table can be as follow:
 
 | Type symbol   | Current state A | Current state B | Current state C |
-|               | W M NS          | W M NS          | W M NS          |
 | ------------- | ------------- |:-------------:| ----------------------:|
 | 0             | 1 R B         | 1 L A         | 1 L B                  |
 | 1             | 1 L C         | 1 R B         | 1 R 'Stop state'       |

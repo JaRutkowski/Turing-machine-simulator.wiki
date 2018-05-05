@@ -1,4 +1,4 @@
-# What is the Truring Machine?
+# What is the Turing Machine?
 A Turing machine is a hypothetical machine thought of by the mathematician Alan Turing in 1936. Despite its simplicity, the machine can simulate any computer algorithm, no matter how complicated it is. 
 
 # Machine construction
@@ -14,6 +14,22 @@ The set of instructions makes simple program and can be explained as follows:
 * **Write instruction** : None; Write 1; Write 0
 * **Move instruction** : None; Move tape to the right; Move tape to the right
 
-In 
+To complete the program, the state changes during the execution of the program on the machine must be considered. The following changes must be aded to table which can now be called a state table:
+
+* **Symbol read** : Blank; 0; 1
+* **Write instruction** : None; Write 1; Write 0
+* **Move instruction** : None; Move tape to the right; Move tape to the right
+* **Next state** : Stop state; State 0; State 1
+
+# Mathematical model
+
+In mathematical model Turing Machine is described by the equation:
+M = <Q, Σ, Γ, δ, q0, B, F>
+
+The elements means:
+Q - is a finite, non - empty set of states,
+Σ - is the set of input symbols, that is, the set of symbols allowed to appear in the initial tape contents,
+Γ - is a finite, non - empty set  of tape alphabet symbols;
+δ - (Q \ F) x Γ → Q x Γ x {L,R} is a partial function called the transition function, where 
   	                
 

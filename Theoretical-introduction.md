@@ -11,11 +11,11 @@ It consists of an infinitely-long tape which acts like the memory in a typical c
 The set of instructions makes simple program and can be explained as follows:
 Colons can be used to align columns.
 
-| *Symbol read* | *Write instruction* | *Move instruction* |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Symbol read   | Write instruction | Move instruction |
+| ------------- |:-------------:| ----------------------:|
+| Blank         | None          | None                   |
+| 0             | Write 1       | Move type to the right |
+| 1             | Write 0       | Move type to the left  |
 
 There must be at least 3 dashes separating each header cell.
 The outer pipes (|) are optional, and you don't need to make the 

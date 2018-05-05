@@ -11,7 +11,7 @@ It consists of an infinitely-long tape which acts like the memory in a typical c
 The set of instructions makes simple program and can be explained as follows:
 Colons can be used to align columns.
 
-| Tables        | Are           | Cool  |
+| *Symbol read* | *Write instruction* | *Move instruction* |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |

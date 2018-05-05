@@ -9,8 +9,24 @@ It consists of an infinitely-long tape which acts like the memory in a typical c
 3. Move the tape left of right by one square so that the machine can read and edit the symbol on a neighbouring square.
 
 The set of instructions makes simple program and can be explained as follows:
+Colons can be used to align columns.
 
-* **Symbol read** : Blank; 0; 1
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+There must be at least 3 dashes separating each header cell.
+The outer pipes (|) are optional, and you don't need to make the 
+raw Markdown line up prettily. You can also use inline Markdown.
+
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
+
+*  : ; ; 
 * **Write instruction** : None; Write 1; Write 0
 * **Move instruction** : None; Move tape to the right; Move tape to the right
 
@@ -24,12 +40,17 @@ To complete the program, the state changes during the execution of the program o
 # Mathematical model
 
 In mathematical model Turing Machine is described by the equation:
-M = <Q, Σ, Γ, {\displaystyle \delta } \delta, q0, B, F>
+
+M = <Q, Σ, Γ, δ, q0, B, F>
 
 The elements means:
 Q - is a finite, non - empty set of states,
+
 Σ - is the set of input symbols, that is, the set of symbols allowed to appear in the initial tape contents,
+
 Γ - is a finite, non - empty set  of tape alphabet symbols;
-{\displaystyle \delta } \delta - (Q \ F) x Γ → Q x Γ x {L,R} is a partial function called the transition function, where L is left shift, R is right shift. If {\displaystyle \delta } \delta  is not defined on the current state and the current tape symbol, then the machine halts
+
+δ - (Q \ F) x Γ → Q x Γ x {L,R} is a partial function called the transition function, where L is left shift, R is right shift. If δ  is not defined on the current state and the current tape symbol, then the machine halts
+
   	                
 

@@ -27,10 +27,12 @@ Sepcified user requirements:
 
 # Functional Specification
 A collection of system features desired for application saying how the system should implement the requirements delivered by a imperative statements (subject, aux. verb, main verb, object).
+
 1.1 Subject - User, object - Graph
 * The _user_ will _create_ the _Graph_ using file editor.
 * The _user_ will _load_ the _Graph from file_.
 * The _user_ will _edit_ the _Graph from file_.
+
 1.2 Subject - User, object - Turing machine
 * The _user_ will _start_ the _Turing machine_.
 * The _user_ will _navigate_  between the states of the _Turing machine_.
@@ -40,6 +42,7 @@ A collection of system features desired for application saying how the system sh
 * The _system_ will _validate_ the created _graph_.
 * The _system_ will _save_ the created _graph_.
 * The _system_ will _save_ the edited _graph_.
+
 2.2 Subject - System, object - Turing machine
 * The _system_ will _start_ the animation of _Turing machine_ process.
 * The _system_ will _reset_ the memory of _Turing machine_ instantaneous states and GUI Turing machine representation.

@@ -1,0 +1,1 @@
+Guid the requirements, specification, design, development, testing, maintenance and improvement of systems. Dedicate for managers, engineers, testers and people with domain knowledge.

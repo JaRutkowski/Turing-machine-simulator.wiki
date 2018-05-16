@@ -68,8 +68,6 @@ Main window has number (MW001) and includes menu bar that is using for navigatio
 * Button 'Create' - its action opens window "Editor window (EW001)" in CREATE context that cause visibility of 'Save as..' and 'Close' buttons on the derivatives window. The hot key that triggers the action is 'Ctrl+N'.
 * Button 'Load' - its action opens window "File window (FW001)" in LOAD context that cause visibility of 'Open' and 'Close' buttons on the derivatives window. The hot key that triggers the action is 'Ctrl+L'.
 * Button 'Edit' - its action opens window "Editor window (EW001)" in MODIFY context that cause visibility of 'Save' and 'Close' buttons on the derivatives window. The hot key that triggers the action is 'Ctrl+E'.
-* **_Button 'Save'_**
-* **_Button 'Save as...'_** **_//TODO change_**
 * Button 'Exit' - its action cause closing application. The hot key that trigger the action is 'Ctrl+Q'. **_//TODO change_**
 
 2. Control
@@ -90,8 +88,8 @@ File window has number (FW001) and includes directory field, directory panel, th
 Editor window has number (EW001) and includes file name label representing name of opened file, graph editor panel used for graph modifications, 'save' button or 'save as...' buttons use for saving changes, graph and 'cancel' button=. It consist of following elements:
 * File name label - it represents name of opened file.
 * Graph editor panel - its contains choosen file content that is the representation of graph. It can be changed using proper rules. File has specific strucutre that is described in the chapter **_//TODO chapter name_**.
-* Button 'Save' - its action saves changes to file without opening FW001.
-* Button 'Save as...' - its action saves new graph to file that is created in the proper directory after opening FW001.
+* Button 'Save' - its action saves changes to file without opening FW001. The hot key that triggers the action is 'Ctrl+S'.
+* Button 'Save as...' - its action saves new graph to file that is created in the proper directory after opening FW001. The hot key that triggers the action is 'Ctrl+Alt+S'.
 * Button 'Close' - its action close opened window.
 
 # Project Plan

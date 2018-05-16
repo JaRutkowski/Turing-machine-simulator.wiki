@@ -62,6 +62,15 @@ Application consist of three windows and dialogs using for informing user about 
 | File window   | Browsing, creating, editing graphs files   | Directory field, directory panel, 'save' button, 'save as...' button, 'cancel' button |
 | Editor window | Browsing, creating, deleting graphs files  | File name label, graph editor panel, 'save' button, 'save as...' button, 'cancel' button   |
 
+### Main window
+Main window has number (MW001) and inludes menu bar that is using for navigation between core functionalities of the application. It consist of following elements:
+* Button 'Create' - its actions opens window "Editor window (EW001)" in CREATE context that cause visibility of 'Save as..' and 'Close' buttons on the derivatives window.
+* Button 'Load' - its actions opens window "File window (FW001)" in LOAD context that cause visibility of 'Open' and 'Close' buttons on the derivatives window.
+* Button 'Edit' - its actions opens window "Editor window (EW001)" in MODIFY context that cause visibility of 'Save' and 'Close' buttons on the derivatives window.
+* Button 'Save'
+* Button 'Save as..'
+* Button 'Exit' - its actions cause closing application.
+
 # Project Plan
 
 # Design Documents

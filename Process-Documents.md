@@ -47,7 +47,7 @@ A collection of system features desired for application saying how the system sh
 * The _system_ will _start_ the animation of _Turing machine_ process.
 * The _system_ will _reset_ the memory of _Turing machine_ instantaneous states and GUI Turing machine representation.
 
-# Design Documents
+# Graphic user interface project
 Described in previous chapters user requirements - goals, functions and strutures are realisated be the graphic user interface. It is defined in the application mockup created by [Lumzy.com](http://lumzy.com/) based on that appropriate GUI is created in the application. The GUI project consist of:
 
 1. windows - the main container which contains panels, controls like buttons, tex fields.
@@ -92,9 +92,9 @@ Editor window has number (EW001) and includes file name label representing name 
 * Button 'Save as...' - its action saves new graph to file that is created in the proper directory after opening FW001. The hot key that triggers the action is 'Ctrl+Alt+S'.
 * Button 'Close' - its action close opened window. The hot key that triggers the action is 'Esc'.
 
-# Project Plan
-
 # Design Documents
+
+# Project Plan
 
 # Configuration Management
 

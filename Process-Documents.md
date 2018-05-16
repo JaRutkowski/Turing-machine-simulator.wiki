@@ -79,7 +79,7 @@ File window has number (FW001) and includes directory field, directory panel, th
 ### Editor window
 Editor window has number (EW001) and includes file name label representing name of opened file, graph editor panel used for graph modifications, 'save' button or 'save as...' buttons use for saving changes, graph and 'cancel' button=. It consist of following elements:
 * File name label - it represents name of opened file.
-* Graph editor panel - its contains choosen file content that is the representation of graph. It can be changed using proper rules. File has specific strucutre that is described in the chapter _**//TODO chapter name**_.
+* Graph editor panel - its contains choosen file content that is the representation of graph. It can be changed using proper rules. File has specific strucutre that is described in the chapter **_//TODO chapter name_**.
 * Button 'Save' - its action saves changes to file without opening FW001.
 * Button 'Save as...' - its action saves new graph to file that is created in the proper directory after opening FW001.
 * Button 'Close' - its action close opened window.

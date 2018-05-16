@@ -48,6 +48,13 @@ A collection of system features desired for application saying how the system sh
 * The _system_ will _reset_ the memory of _Turing machine_ instantaneous states and GUI Turing machine representation.
 
 # Design Documents
+Described in previous chapters user requirements - goals, functions and strutures are realisated be the graphic user interface. It is defined in the application mockup created by [Lumzy.com](http://lumzy.com/) based on that appropriate GUI is created in the application. The GUI project consist of:
+
+1. windows - the main container which contains panels, controls like buttons, tex fields.
+2. panels - container which is used for grouping elements conected with the same business logic
+3. controls - graphic user interface elements used for interaction with user, can trigger action or store informations.
+
+Application consist of three windows and dialogs using for informing user about problems, warnings, giving tips. Below is the GUI project.
 
 # Project Plan
 

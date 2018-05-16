@@ -54,7 +54,13 @@ Described in previous chapters user requirements - goals, functions and struture
 2. panels - container which is used for grouping elements conected with the same business logic
 3. controls - graphic user interface elements used for interaction with user, can trigger action or store informations.
 
-Application consist of three windows and dialogs using for informing user about problems, warnings, giving tips. Below is the GUI project.
+Application consist of three windows and dialogs using for informing user about problems, warnings, giving tips. Below is the list of application windows:
+
+| Window name   | Window main roles | Window elements |
+| ------------- |:--------------------------------------:| :----------------------|
+| Main window   | Representation of process animation        | Menu bar, Graph panel, Turing machine configuration panel, Navigation panel |
+| File window   | Browsing, creating, editing graphs files   | Directory field, directory panel, 'save' button, 'save as...' button, 'cancel' button |
+| Editor window | Browsing, creating, deleting graphs files  | File name label, graph editor panel, 'save' button, 'save as...' button, 'cancel' button   |
 
 # Project Plan
 

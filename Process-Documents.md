@@ -1,1 +1,59 @@
 Guid the requirements, specification, design, development, testing, maintenance and improvement of systems. Dedicate for managers, engineers, testers and people with domain knowledge.
+
+# User Requirements
+Despite the project simplicity and its characteristics in the first phase - 'The idea' including initialization and analysis and planning - the user requirements was extracted using simplified Goal-Driven Design (GDD). This methodology is used to supports the realization products, websites, web applications. The most important element of product design was user requirements. There are no stakeholders and needs of business realationships, channels, brand interactions analisys that makes GDD simply. The idea of GDD can be presented by following picture:
+
+<div align="center"><a href="url"><img src="https://cdn-images-1.medium.com/max/1600/0*JaJhFxQ3oIEotnrA.png" height="400"></div><div align="center"><b>'Goal-Driven Design' in 3 Steps [medium.com]</b></div>
+
+Sepcified user requirements:
+1. Goals
+* (a) Turing machine configuration
+* (b) Turing machine graphic interpretation
+* (c) Instantaneous state description
+* (d) Input type validation
+2. Functions
+* (AD.a) Creating turing machine graph representation using file
+* (AD.a) Loading turing machine graph representation from file
+* (AD.a) Editing turing machine graph representation using file
+* (AD.b) Drawing graph and turing machine parameters definition
+* (AD.b) Drawing animation for turing machine process representation
+* (AD.c) Using memory for accessing instantaneous state description in graphic representation
+* (AD.d) Validating input type after loading or editing turing machine configuration
+3. Structures
+* (AD.a) File
+* (AD.a) Graph
+* (AD.a) File-Graph mapper
+* (AD.c, AD.d) Turing machine
+
+# Functional Specification
+A collection of system features desired for application saying how the system should implement the requirements delivered by a imperative statements (subject, aux. verb, main verb, object).
+1.1 Subject - User, object - Graph
+* The _user_ will _create_ the _Graph_ using file editor.
+* The _user_ will _load_ the _Graph from file_.
+* The _user_ will _edit_ the _Graph from file_.
+1.2 Subject - User, object - Turing machine
+* The _user_ will _start_ the _Turing machine_.
+* The _user_ will _navigate_  between the states of the _Turing machine_.
+* The _user_ will _reset_  between the _Turing machine_.
+
+2.1 Subject - System
+* The _system_ will _validate_ the created _graph_.
+* The _system_ will _save_ the created _graph_.
+* The _system_ will _save_ the edited _graph_.
+2.2 Subject - System, object - Turing machine
+* The _system_ will _start_ the animation of _Turing machine_ process.
+* The _system_ will _reset_ the memory of _Turing machine_ instantaneous states and GUI Turing machine representation.
+
+# Design Documents
+
+# Project Plan
+
+# Design Documents
+
+# Configuration Management
+
+# Test Plan
+
+# User Training Plan
+
+# Acceptance Tests

@@ -62,21 +62,31 @@ Application consist of three windows and dialogs using for informing user about 
 | File window   | Browsing, creating, editing graphs files   | Directory field, directory panel, 'save' button, 'save as...' button, 'cancel' button |
 | Editor window | Browsing, creating, deleting graphs files  | File name label, graph editor panel, 'save' button, 'save as...' button, 'cancel' button   |
 
-### Main window
+### Main window - MW001
 Main window has number (MW001) and includes menu bar that is using for navigation between core functionalities of the application. It consist of following elements:
-* Button 'Create' - its actions opens window "Editor window (EW001)" in CREATE context that cause visibility of 'Save as..' and 'Close' buttons on the derivatives window.
-* Button 'Load' - its actions opens window "File window (FW001)" in LOAD context that cause visibility of 'Open' and 'Close' buttons on the derivatives window.
-* Button 'Edit' - its actions opens window "Editor window (EW001)" in MODIFY context that cause visibility of 'Save' and 'Close' buttons on the derivatives window.
-**_* Button 'Save'_**
-**_* Button 'Save as..' //TODO change_**
-* Button 'Exit' - its actions cause closing application.
+1. File
+* Button 'Create' - its action opens window "Editor window (EW001)" in CREATE context that cause visibility of 'Save as..' and 'Close' buttons on the derivatives window. The hot key that triggers the action is 'Ctrl+N'.
+* Button 'Load' - its action opens window "File window (FW001)" in LOAD context that cause visibility of 'Open' and 'Close' buttons on the derivatives window. The hot key that triggers the action is 'Ctrl+L'.
+* Button 'Edit' - its action opens window "Editor window (EW001)" in MODIFY context that cause visibility of 'Save' and 'Close' buttons on the derivatives window. The hot key that triggers the action is 'Ctrl+E'.
+* **_Button 'Save'_**
+* **_Button 'Save as...'_** **_//TODO change_**
+* Button 'Exit' - its action cause closing application. The hot key that trigger the action is 'Ctrl+Q'. **_//TODO change_**
 
-### File window
+2. Control
+* Button 'Run/Pause' - its action runs or pause the turing machine animation (presented in MW001). The hot key that triggers the action is 'Ctrl+up'.
+* Button 'Step back' - its action shows previous step in that was the turing machine if it is not in the first state - it change the state of the graph panel in MW001. The hot key that triggers the action is 'Ctrl+left'.
+* Button 'Step forward' -its action shows next step in that will bethe turing machine if it is not in the terminal state - it changes the state of the graph panel in MW001. The hot key that triggers the action is 'Ctrl+right'.
+* Button 'Reset' - its action reset the state of the graph to te initial state that was loaded from file. The hot key that triggers the action is 'Ctrl+down'.
+* Button 'Jamp to step...' - its action open the window **_//TODO window Jamp to state..._** and moves to selected state. The hot key that triggers the action is 'Ctrl+J'.
+
+3. About
+
+### File window - FW001
 File window has number (FW001) and includes directory field, directory panel, that are using for choosing file directory. It consist of following elements:
 * Button 'Open' - its action opens choosen file and returns to MW001.
 * Button 'Close' - its action close opened window.
 
-### Editor window
+### Editor window - EW001
 Editor window has number (EW001) and includes file name label representing name of opened file, graph editor panel used for graph modifications, 'save' button or 'save as...' buttons use for saving changes, graph and 'cancel' button=. It consist of following elements:
 * File name label - it represents name of opened file.
 * Graph editor panel - its contains choosen file content that is the representation of graph. It can be changed using proper rules. File has specific strucutre that is described in the chapter **_//TODO chapter name_**.
